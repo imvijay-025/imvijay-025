@@ -1,10 +1,12 @@
 <div align="center">
 
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img src="assets/banner-dark.png" alt="Vijayakumar A — Data Analytics and AI & Data Science" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.png">
+  <img src="banner-dark.png" alt="Vijayakumar A — Data Analytics and AI & Data Science" width="100%">
 </picture>
+
 
 <h1>Hi, I'm Vijayakumar 👋</h1>
 <h3>Data Analytics · AI & Data Science · Building with Data</h3>
