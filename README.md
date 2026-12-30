@@ -1,196 +1,186 @@
 <div align="center">
 
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.png">
-  <img src="banner-dark.png" alt="Vijayakumar A — Data Analytics and AI & Data Science" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Vijayakumar A - AI and Data Science Developer" src="assets/banner-light.svg" width="100%">
 </picture>
 
-
-<h1>Hi, I'm Vijayakumar 👋</h1>
-<h3>Data Analytics · AI & Data Science · Building with Data</h3>
-
-<p>
-  <a href="https://github.com/imvijay-025">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Turning+Data+into+Insights;Python+%7C+SQL+%7C+Power+BI;Exploring+AI%2FML+and+Generative+AI;Analyze.+Build.+Innovate." alt="Typing animation">
-  </a>
+<p align="center">
+  <img src="assets/vijay-profile.png" alt="Vijayakumar A" width="150">
 </p>
 
-<p>
-  <a href="https://github.com/imvijay-025?tab=followers"><img src="https://img.shields.io/github/followers/imvijay-025?style=for-the-badge&logo=github&color=2563eb" alt="Followers"></a>
-  <img src="https://komarev.com/ghpvc/?username=imvijay-025&style=for-the-badge&color=7c3aed" alt="Profile views">
-</p>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a final-year **B.Tech Artificial Intelligence and Data Science** student at Achariya College of Engineering Technology (CGPA: **8.2/10**).
-
-- 📊 Interested in Data Analytics, Business Intelligence, and AI/ML
-- 🧹 Experienced with data cleaning, exploratory data analysis, and dashboard development
-- 🤖 Exploring Generative AI and Prompt Engineering
-- 🌐 Building practical web, AI, and IoT projects
-- 🎯 Seeking an entry-level opportunity in Data Analytics or AI/ML
-
-> I enjoy turning raw data into useful insights and building technology that solves real problems.
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Programming & Data**
-
-<img src="https://skillicons.dev/icons?i=python,java,mysql,js,html,css&perline=6" alt="Python, Java, MySQL, JavaScript, HTML, CSS">
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,flask,react,nodejs,sqlite&perline=7" alt="Git, GitHub, VS Code, Flask, React, Node.js, SQLite">
+**Final-year B.Tech AI &amp; Data Science student building AI-powered applications,<br>data analytics dashboards and database solutions.**
 
 <p>
-  <img src="https://img.shields.io/badge/Power%20BI-Dashboards-F2C811?style=flat-square&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas">
-  <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=flat-square&logo=numpy">
-  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
-  <img src="https://img.shields.io/badge/ESP32-IoT-E7352C?style=flat-square">
+  <a href="https://vijayakumar-portfolio-five.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2F6BFF?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/vijayakumar-annadurai/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge"></a>
+  <a href="https://github.com/imvijay-025"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1E2A5A?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://leetcode.com/u/Vijayakumar_Annadurai/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white"></a>
+  <a href="mailto:vijayakumar29a@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 </div>
 
-## 🚀 Featured Projects
+## About Me
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I am studying **B.Tech Artificial Intelligence and Data Science** at Achariya College of Engineering Technology. My interests are Artificial Intelligence and Data Analytics, and I work with **Python, SQL and Power BI**.
 
-### ✍️ AI Website Copywriter
-AI-powered content generation platform that transforms local business details into structured website copy.
+Through projects and internships I have built AI-powered applications, analytics dashboards and relational databases. I enjoy using these to solve practical problems, and I keep practising through coding challenges.
 
-**Built with:** React, Vite, Node.js, Express, Gemini API
+## Technical Skills
 
-- Prompt pipeline, validation, and refinement
-- Local SEO content generation
-- Live preview and Markdown/HTML export
+| Area | Technologies |
+|:--|:--|
+| **Languages** | <img alt="Python" src="https://img.shields.io/badge/Python-1E2A5A?style=flat-square&logo=python&logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-1E2A5A?style=flat-square&logo=openjdk&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1E2A5A?style=flat-square&logo=javascript&logoColor=white"> |
+| **Database** | <img alt="MySQL" src="https://img.shields.io/badge/MySQL-1E2A5A?style=flat-square&logo=mysql&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-1E2A5A?style=flat-square"> |
+| **Data Analytics** | <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-1E2A5A?style=flat-square"> <img alt="Excel" src="https://img.shields.io/badge/Excel-1E2A5A?style=flat-square"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-1E2A5A?style=flat-square&logo=pandas&logoColor=white"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-1E2A5A?style=flat-square&logo=numpy&logoColor=white"> |
+| **AI &amp; ML** | <img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-1E2A5A?style=flat-square"> <img alt="Generative AI" src="https://img.shields.io/badge/Generative%20AI-1E2A5A?style=flat-square"> <img alt="Prompt Engineering" src="https://img.shields.io/badge/Prompt%20Engineering-1E2A5A?style=flat-square"> <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-1E2A5A?style=flat-square"> <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-1E2A5A?style=flat-square&logo=scikitlearn&logoColor=white"> |
+| **Web** | <img alt="HTML" src="https://img.shields.io/badge/HTML-1E2A5A?style=flat-square&logo=html5&logoColor=white"> <img alt="CSS" src="https://img.shields.io/badge/CSS-1E2A5A?style=flat-square&logo=css&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-1E2A5A?style=flat-square&logo=react&logoColor=white"> <img alt="Vite" src="https://img.shields.io/badge/Vite-1E2A5A?style=flat-square&logo=vite&logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-1E2A5A?style=flat-square&logo=nodedotjs&logoColor=white"> <img alt="Express" src="https://img.shields.io/badge/Express-1E2A5A?style=flat-square&logo=express&logoColor=white"> |
 
-</td>
-<td width="50%" valign="top">
+## Featured Projects
 
-### 🎥 Elilxmeet
-Real-time video conferencing platform with meeting and participant management.
+<a href="https://github.com/imvijay-025/Hospital-ERP-Database"><img src="assets/project-banners/hospital-erp.svg" alt="Hospital ERP Database Management System" width="100%"></a>
 
-**Built with:** Python, Flask, WebRTC, Socket.IO, SQLite
+### Hospital ERP Database Management System
+A relational database with seven interconnected tables, designed in Third Normal Form (3NF) to reduce redundancy.
 
-- Meeting creation and authentication
-- Host-controlled admission and chat
-- Meeting history and event signaling
+- Primary keys, foreign keys and constraints for data integrity
+- Views and indexes to improve data retrieval
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-1E2A5A?style=flat-square"> <img alt="SQL" src="https://img.shields.io/badge/SQL-1E2A5A?style=flat-square">
 
-### 🔔 OliGo — Intelligent Bell Automation
-IoT bell automation system connected to a web dashboard.
+[View repository →](https://github.com/imvijay-025/Hospital-ERP-Database)
 
-**Built with:** Flask, SQLite, ESP32, REST API
+<img src="assets/project-banners/ai-career-copilot.svg" alt="AI Career Copilot - Resume Analyzer" width="100%">
 
-- Daily and date-specific schedules
-- Automatic and manual triggering
-- Dashboard-to-device communication
+### AI Career Copilot - Resume Analyzer
+An AI-powered analyzer that evaluates a resume against a job description using the Google Gemini API.
 
-</td>
-<td width="50%" valign="top">
+- ATS match scoring and strength analysis
+- Missing keyword detection and improvement suggestions
 
-### 📊 Walmart Sales Analysis
-Interactive Power BI dashboard to explore retail sales performance.
+<img alt="HTML" src="https://img.shields.io/badge/HTML-1E2A5A?style=flat-square"> <img alt="CSS" src="https://img.shields.io/badge/CSS-1E2A5A?style=flat-square"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1E2A5A?style=flat-square"> <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-1E2A5A?style=flat-square">
 
-**Built with:** Power BI, Excel
+<img src="assets/project-banners/walmart-dashboard.svg" alt="Walmart Sales Analysis Dashboard" width="100%">
 
-- KPI-focused reporting
-- Sales trend visualization
-- Data-driven business insights
+### Walmart Sales Analysis Dashboard
+An interactive Power BI dashboard analyzing Walmart sales performance and key business metrics.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Sales trends and KPI visualization
+- Product category performance for data-driven insights
 
-### 🧠 Diabetes Prediction
-Machine learning model trained to predict diabetes outcomes from dataset features.
+<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-1E2A5A?style=flat-square"> <img alt="Excel" src="https://img.shields.io/badge/Excel-1E2A5A?style=flat-square">
 
-**Built with:** Python, Pandas, NumPy, Scikit-learn
+<img src="assets/project-banners/saloncopy-ai.svg" alt="SalonCopy.AI - AI Website Copywriter" width="100%">
 
-- Feature standardization
-- Support Vector Machine classifier
-- Reported test accuracy: 77.27%
+### SalonCopy.AI - AI Website Copywriter
+A content generation platform that creates website copy for local businesses using modular prompt engineering.
 
-</td>
-<td width="50%" valign="top">
+- Local SEO planning, copy validation and automatic refinement
+- Live website preview with HTML and Markdown export
 
-### 🤖 Moby Bot
-IoT-based DTMF-controlled robot car.
+<img alt="React" src="https://img.shields.io/badge/React-1E2A5A?style=flat-square"> <img alt="Vite" src="https://img.shields.io/badge/Vite-1E2A5A?style=flat-square"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-1E2A5A?style=flat-square"> <img alt="Express" src="https://img.shields.io/badge/Express-1E2A5A?style=flat-square"> <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-1E2A5A?style=flat-square">
 
-**Built with:** Microcontroller, DTMF decoder, motor driver
+<a href="https://github.com/imvijay-025/House-Price-Prediction"><img src="assets/project-banners/house-price-prediction.svg" alt="House Price Prediction" width="100%"></a>
 
-- Mobile keypad command control
-- Forward, backward, left, and right navigation
+### House Price Prediction
+A Linear Regression model that predicts house prices from property features.
 
-</td>
-</tr>
-</table>
+- Data preprocessing and model training
+- Model evaluation
 
-> Project descriptions are based on my resume. Add each project's actual repository link when you publish or pin the repositories.
+<img alt="Python" src="https://img.shields.io/badge/Python-1E2A5A?style=flat-square"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-1E2A5A?style=flat-square"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-1E2A5A?style=flat-square"> <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-1E2A5A?style=flat-square">
 
-## 💼 Experience
+[View repository →](https://github.com/imvijay-025/House-Price-Prediction)
 
-**Prompt Engineering Intern — Future Interns**  
-*Feb 2026 – Mar 2026*
-- Designed and optimized prompts to improve LLM responses.
-- Applied prompt engineering and Generative AI techniques to practical tasks.
+**More projects:** Elilxmeet (video conferencing) · OliGo (IoT bell automation) · Diabetes Prediction · Moby Bot (DTMF robot car)
 
-**Data Analyst Intern — Pantech e-Solution**  
-*Jun 2025 – Jul 2025*
-- Cleaned and analyzed datasets using Python, Pandas, NumPy, and SQL.
-- Created Power BI dashboards and performed exploratory data analysis.
-
-## 📈 GitHub Overview
+## GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=imvijay-025&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imvijay-025&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
-  <br>
-  <img src="https://streak-stats.demolab.com?user=imvijay-025&theme=tokyonight&hide_border=true" alt="GitHub streak">
-  <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=imvijay-025&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats/stats-light.svg">
+  <img alt="GitHub statistics" src="assets/stats/stats-light.svg" width="460">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/top-langs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats/top-langs-light.svg">
+  <img alt="Most used languages" src="assets/stats/top-langs-light.svg" width="340">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=imvijay-025&hide_border=true&theme=tokyonight">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=imvijay-025&hide_border=true&theme=default">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=imvijay-025&hide_border=true&theme=default" width="600">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=imvijay-025&hide_border=true&area=true&bg_color=0A0F24&color=B4C0E8&line=8B5CF6&point=22D3EE">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=imvijay-025&hide_border=true&area=true&bg_color=FFFFFF&color=475569&line=2F6BFF&point=7C3AED">
+  <img alt="Contribution graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=imvijay-025&hide_border=true&area=true&bg_color=FFFFFF&color=475569&line=2F6BFF&point=7C3AED" width="100%">
+</picture>
+
 </div>
 
-## 🎓 Education & Certifications
-
-**B.Tech — Artificial Intelligence and Data Science**  
-Achariya College of Engineering Technology · 2023–Present  
-CGPA: 8.2/10
-
-- Foundations of Prompt Engineering — AWS
-- Placement Training Programme (Java Full Stack) — Infoziant
-- GenAI Powered Data Analytics Job Simulation — Tata / Forage
-- Data Analytics Job Simulation — Deloitte / Forage
-- Deep Learning Onramp — MathWorks
-- Data Analytics with Python — NPTEL
-
-## 🤝 Let's Connect
+## Problem Solving
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/vijayakumar-annadurai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:vijayakumar29a@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/imvijay-025"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+<a href="https://leetcode.com/u/Vijayakumar_Annadurai/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Vijayakumar_Annadurai?ext=heatmap&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Vijayakumar_Annadurai?ext=heatmap&theme=light">
+  <img alt="LeetCode statistics" src="https://leetcard.jacoblin.cool/Vijayakumar_Annadurai?ext=heatmap&theme=light" width="500">
+</picture>
+</a>
+
+Practising mainly in Python and SQL · [Visit LeetCode →](https://leetcode.com/u/Vijayakumar_Annadurai/)
+
 </div>
 
-<div align="center">
-  <br>
-  <i>Analyze. Build. Innovate. Keep learning.</i>
-  <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:2563EB,100:7C3AED" width="100%" alt="Profile footer">
-</div>
+<!-- HACKERRANK: replace YOUR_USERNAME with your public profile name, then delete these comment markers.
+## HackerRank
+<p align="center"><a href="https://www.hackerrank.com/profile/YOUR_USERNAME"><img alt="Visit HackerRank" src="https://img.shields.io/badge/Visit%20HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"></a></p>
+-->
+
+## Experience
+
+**AI/ML Intern** · ApnoAI · *Dec. 2026* · Remote
+- Worked with Python, NumPy and Pandas to explore Machine Learning concepts.
+- Practised model training, evaluation and Prompt Engineering.
+
+**Database Management (SQL) Intern** · Arrowstack Technologies · *Nov. 2026 – Dec. 2026* · Remote
+- Gained practical experience in SQL-based database management through a 30-day virtual internship.
+- Strengthened understanding of database concepts and SQL techniques, and worked with relational databases.
+
+**Prompt Engineering Intern** · Future Interns · *Feb. 2026 – Mar. 2026* · Remote
+- Designed and optimized prompts to generate relevant, structured content using Generative AI tools.
+- Developed business website copy, UGC ad content and SEO-focused blog content.
+
+**Data Analyst Intern** · Pantech E-Learning Pvt. Ltd. · *Jun. 2025 – Jul. 2025* · Remote
+- Analyzed and cleaned datasets using Python, Pandas, NumPy and SQL.
+- Performed exploratory data analysis and created interactive Power BI dashboards.
+
+## Education
+
+**B.Tech – Artificial Intelligence and Data Science** · *2023 – Present*<br>
+Achariya College of Engineering Technology · CGPA **8.5/10**
+
+## Currently Learning
+
+- Machine Learning model training and evaluation
+- Generative AI and Prompt Engineering
+- Problem solving in Python and SQL
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://vijayakumar-portfolio-five.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2F6BFF?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/vijayakumar-annadurai/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge"></a>
+  <a href="https://github.com/imvijay-025"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1E2A5A?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://leetcode.com/u/Vijayakumar_Annadurai/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white"></a>
+  <a href="mailto:vijayakumar29a@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
