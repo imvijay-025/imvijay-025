@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="House Price Prediction">
+<defs><linearGradient id="g" x1="0" x2="1" y2="1"><stop offset="0" stop-color="#101838"/><stop offset="1" stop-color="#2A1B5E"/></linearGradient></defs>
+<rect width="1200" height="250" rx="18" fill="url(#g)"/><rect x="48" y="62" width="6" height="126" rx="3" fill="#2F6BFF"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="84" y="124" font-size="50" font-weight="800" fill="#FFFFFF">House Price Prediction</text><text x="84" y="176" font-size="28" fill="#B4C0E8">Linear Regression with Scikit-learn</text></g>
+<g fill="none" stroke="#67E8F9" stroke-width="3" opacity=".75"><path d="M800 190L870 120L940 190M818 172V215H922V172"/><path d="M970 200L1110 70" stroke-dasharray="8 8"/><circle cx="985" cy="175" r="6"/><circle cx="1010" cy="180" r="6"/><circle cx="1035" cy="130" r="6"/><circle cx="1070" cy="125" r="6"/><circle cx="1095" cy="70" r="6"/></g></svg>

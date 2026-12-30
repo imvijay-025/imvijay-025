@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Hospital ERP Database">
+<defs><linearGradient id="g" x1="0" x2="1" y2="1"><stop offset="0" stop-color="#101838"/><stop offset="1" stop-color="#2A1B5E"/></linearGradient></defs>
+<rect width="1200" height="250" rx="18" fill="url(#g)"/><rect x="48" y="62" width="6" height="126" rx="3" fill="#2F6BFF"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="84" y="124" font-size="50" font-weight="800" fill="#FFFFFF">Hospital ERP Database</text><text x="84" y="176" font-size="28" fill="#B4C0E8">Relational database design in 3NF</text></g>
+<g fill="none" stroke="#67E8F9" stroke-width="3" opacity=".75"><rect x="760" y="40" width="120" height="56" rx="8"/><line x1="760" y1="58" x2="880" y2="58"/><rect x="980" y="40" width="120" height="56" rx="8"/><line x1="980" y1="58" x2="1100" y2="58"/><rect x="870" y="140" width="120" height="56" rx="8"/><line x1="870" y1="158" x2="990" y2="158"/><path d="M880 68H980M820 96V168H870M1040 96V168H990"/></g></svg>
